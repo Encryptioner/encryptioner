@@ -99,11 +99,11 @@ _Typescript_, _JavaScript_, _C/C++_, _Python_, _Go_, _Dart_, _Java_, _PHP_
 
 #### 👉 &nbsp;Backend:
 
-_NodeJS_, _ExpressJS_, _WebSocket_, _Socket.IO_, _NestJS_, _OpenAI Realtime API_, _MCP Server_, _Flask_, _Django_, _Laravel_
+_NodeJS_, _ExpressJS_, _WebSocket_, _Socket.IO_, _NestJS_, _OpenAI Realtime API_, _MCP Server_, _Flask_, _Django_, _Laravel_, _REST APIs_, _Microservices_, _BullMQ_
 
 #### 👉 &nbsp;Frontend:
 
-_VueJS (2 & 3)_, _React JS_, _Next.js_, _Tailwind CSS_, _Vuetify_, _BackboneJS_, _WebRTC_, _Vite_, _Webpack_, _Material UI_, _Bootstrap_, _i18n_, _CSS_, _HTML_
+_VueJS (2 & 3)_, _React JS_, _Next.js_, _Tailwind CSS_, _Vuetify_, _Redux_, _BackboneJS_, _WebRTC_, _Vite_, _Webpack_, _Material UI_, _Bootstrap_, _i18n_, _CSS_, _HTML_
 
 #### 👉 &nbsp;Mobile Apps:
 
@@ -119,7 +119,7 @@ _Shopify_, _Agile (Scrum)_, _Git_, _pnpm Workspaces_, _Yarn_, _npm_, _ESLint_, _
 
 #### 👉 &nbsp;CI/CD:
 
-_AWS_, _Bitbucket Pipelines_, _PM2_, _Nginx_, _Docker_, _Jenkins_, _K8s_, _GitHub Actions_, _Heroku_, _Render_, _Jira_, _Trello_, _Bash_, _SSH_
+_AWS_, _Bitbucket Pipelines_, _PM2_, _Nginx_, _Docker_, _Jenkins_, _K8s_, _Datadog_, _GitHub Actions_, _Heroku_, _Render_, _Jira_, _Trello_, _Bash_, _SSH_
 
 #### 👉 &nbsp;Environment:
 
